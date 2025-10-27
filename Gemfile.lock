@@ -57,7 +57,7 @@ DEPENDENCIES
   mocha
   racc
   rake
-  rubocop (~> 1.50.0)
+  rubocop
   rubocop-minitest
   rubocop-rake
   simplecov
