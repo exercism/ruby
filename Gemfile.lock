@@ -5,14 +5,19 @@ GEM
     base64 (0.2.0)
     citrus (3.0.2)
     docile (1.4.0)
+    drb (2.3.0)
     json (2.8.1)
-    minitest (5.22.3)
+    minitest (6.1.0)
+      drb (~> 2.0)
+      prism (>= 1.5, < 3)
     mocha (2.1.0)
       ruby2_keywords (>= 0.0.5)
+    ostruct (0.6.3)
     parallel (1.26.3)
     parser (3.3.6.0)
       ast (~> 2.4.1)
       racc
+    prism (2.3.0)
     racc (1.7.3)
     rainbow (3.1.1)
     rake (13.2.1)
@@ -55,6 +60,7 @@ DEPENDENCIES
   base64
   minitest
   mocha
+  ostruct
   racc
   rake
   rubocop

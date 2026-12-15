@@ -1,6 +1,7 @@
 source 'https://rubygems.org'
 
 gem 'base64'
+gem 'ostruct'
 gem 'minitest'
 gem 'rake'
 gem 'toml-rb', require: false
