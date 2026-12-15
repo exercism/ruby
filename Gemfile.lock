@@ -3,15 +3,18 @@ GEM
   specs:
     ast (2.4.2)
     base64 (0.2.0)
+    benchmark (0.5.0)
     citrus (3.0.2)
     docile (1.4.0)
     drb (2.3.0)
     json (2.21.2)
     language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
+    logger (1.7.0)
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
+    minitest-mock (5.27.0)
     mocha (2.1.0)
       ruby2_keywords (>= 0.0.5)
     ostruct (0.6.3)
@@ -65,7 +68,10 @@ PLATFORMS
 
 DEPENDENCIES
   base64
+  benchmark
+  logger
   minitest
+  minitest-mock
   mocha
   ostruct
   racc
