@@ -226,7 +226,7 @@ class ProteinTranslationTest < Minitest::Test
     end
   end
 
-  def test_unknown_amino_acids_not_part_of_a_codon_cant_translate
+  def test_unknown_nucleotides_not_part_of_a_codon_cant_translate
     skip
     strand = 'XYZ'
     assert_raises(InvalidCodonError) do
