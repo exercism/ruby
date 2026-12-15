@@ -9,7 +9,7 @@ gem 'rake'
 gem 'logger', require: false
 gem 'toml-rb', require: false
 gem 'mocha', require: false
-gem 'rubocop', require: false
+gem 'rubocop', '~> 1.93', require: false
 gem 'rubocop-minitest', require: false
 gem 'rubocop-rake', require: false
 gem 'simplecov', require: false
