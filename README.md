@@ -130,8 +130,22 @@ We are also available at our community forum: [building-exercism]
 
 ## Ruby icon
 
-The Ruby icon is the Vienna.rb logo, and is used with permission. Thanks Floor
-Dress :)
+The Ruby icon is the Vienna.rb logo, and is used with permission.
+Thanks Floor Dress :)
+
+## Regenerating the test files in Docker
+
+From inside the root of the Ruby track,
+
+```bash
+docker run --rm --entrypoint bash -v "$PWD:/workspace" -w /workspace exercism/ruby-test-runner -c '
+    apk add --no-cache build-base &&
+    gem install bundler -v 2.5.7 &&
+    export BUNDLE_PATH=/tmp/ruby-bundle &&
+    bundle install &&
+    bundle exec ./bin/generate --all
+'
+```
 
 [#anatomy-of-an-exercise]: #anatomy-of-an-exercise
 [assertion]: https://github.com/exercism/ruby/blob/master/lib/generator/exercise_case/assertion.rb
