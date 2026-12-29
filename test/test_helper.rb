@@ -27,6 +27,7 @@ unless ENV['CI']
 end
 
 require 'minitest/autorun'
+require 'minitest/mock'
 require 'mocha/minitest'
 
 # So we can be sure we have coverage on the whole lib directory:
